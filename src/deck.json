@@ -1,0 +1,13 @@
+{
+ "title": "OpenDirector · Live session · 14 Dec 2026",
+ "meta": "OpenDirector · Live session · 14 Dec 2026",
+ "order": ["cover","about","models","price","expiry","permodel","magi","tonight","series","claude","start"],
+ "sections": [
+  {"name": "Intro", "start": "cover"},
+  {"name": "Who we are", "start": "about"},
+  {"name": "Every model", "start": "models"},
+  {"name": "What it costs", "start": "price"},
+  {"name": "Tonight", "start": "tonight"},
+  {"name": "Get started", "start": "start"}
+ ]
+}
