@@ -832,6 +832,16 @@ section[data-at="1"] .q1,section[data-at="2"] .q2,section[data-at="3"] .q3,secti
 section[data-at="5"] .qd{opacity:1;transform:none;border-color:var(--pink);background-color:#1a1016;box-shadow:0 0 40px rgba(255,61,139,.18)}
 .run.c4{grid-template-columns:repeat(4,1fr)}
 .mods .cap2{font-family:'Anton',Impact,sans-serif;font-size:40px;text-transform:uppercase;line-height:1;margin:-6px 0 24px}
+.run.c3{grid-template-columns:repeat(3,1fr)}
+.s-wf3 .run div{min-height:470px;display:flex;flex-direction:column}
+.s-wf3 .run p{font-size:26px}
+.s-wf3 .run div.hot{border-color:var(--pink);box-shadow:0 0 60px rgba(255,61,139,.18)}
+.s-wf3 .run p.proof{margin-top:auto;padding-top:22px;border-top:1.5px solid var(--line);color:var(--text);font-size:24px;line-height:1.4}
+.s-wf3 .run p.proof strong{font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:40px;color:var(--pink)}
+.s-wf3 .run div.proof{margin-top:auto;padding:22px 0 0;border:none;border-top:1.5px solid var(--line);border-radius:0;background:none;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:16px;animation:none}
+.s-wf3 .run div.proof p{margin:0;display:flex;flex-direction:column}
+.s-wf3 .run div.proof strong{font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:44px;line-height:1;color:var(--pink)}
+.s-wf3 .run div.proof span{font-size:20px;color:var(--mute);margin-top:6px}
 
 #lb{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px}
 #lb.on{display:flex}#lb video{max-width:92vw;max-height:86vh;border-radius:12px;background:#000}
@@ -913,7 +923,7 @@ section[data-at="5"] .qd{opacity:1;transform:none;border-color:var(--pink);backg
 <div class="body" data-step="5">
  <div class="four">
   <div class="qd q1" data-step="1"><b>01</b><span class="mono">For everyone</span><h3>Every top model in one place</h3><p>Video, image and audio. Every top model, ElevenLabs built in.</p></div>
-  <div class="qd q2" data-step="2"><b>02</b><span class="mono">Inbuilt workflows</span><h3>Workflows, not just a prompt box</h3><p>Micro drama series, motion transfer and Ad Studio templates, ready to use.</p></div>
+  <div class="qd q2" data-step="2"><b>02</b><span class="mono">Inbuilt workflows</span><h3>Workflows, not just a prompt box</h3><p>Faceless videos, motion transfer and Ad Studio. Plus micro dramas inside Claude.</p></div>
   <div class="qd q3" data-step="3"><b>03</b><span class="mono">Claude &amp; ChatGPT</span><h3>Make videos by chatting</h3><p>Paste one code to connect. Then plan, generate and edit in Claude or ChatGPT.</p></div>
   <div class="qd q4" data-step="4"><b>04</b><span class="mono">Costing</span><h3>Better and cheaper than Higgsfield</h3><p>Seedance 2.5 costs 9–52% less, depending on the Higgsfield plan. Credits never expire. 1 credit = $1.</p></div>
  </div>
@@ -933,17 +943,16 @@ section[data-at="5"] .qd{opacity:1;transform:none;border-color:var(--pink);backg
 </div>
 <div class="foot"><span class="mono num"><b>05</b> / 13</span><div class="bar"><i style="width:38.5%"></i></div><span class="mono sect">For everyone</span></div><div class="grain"></div></section>
 
-<section data-i="5" class="s-tonight"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
+<section data-i="5" class="s-tonight s-wf3"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
 <div class="glow" style="left:600px;top:500px;width:900px;height:500px;background:rgba(155,123,242,.12)"></div>
-<div class="hd"><div><span class="kick">02 · Inbuilt workflows</span><h2>Workflows, <em>built in.</em></h2></div></div>
+<div class="hd"><div><span class="kick">02 · Inbuilt workflows</span><h2>Three workflows. <em>Ready to use.</em></h2></div></div>
 <div class="body">
- <div class="run c4">
-  <div><b>01</b><h3>Micro drama series</h3><p>Eight episodes from one script, with the same characters throughout.</p></div>
-  <div><b>02</b><h3>Motion transfer</h3><p>Our answer to Genjutsu: give any character the moves from a reference video.</p></div>
-  <div><b>03</b><h3>Ad Studio</h3><p>Ready-made ad formats: pick a template, add your product.</p></div>
-  <div><b>04</b><h3>Full-size prompt box</h3><p>Long prompts open in a full popup, not a cramped field.</p></div>
+ <div class="run c3">
+  <div class="hot"><b>01</b><h3>Faceless videos</h3><p>For your Instagram or YouTube. Pick a niche or write your own, or start from a template.</p><div class="proof"><p><strong>700K+</strong><span>views on my own channels</span></p><p><strong>800K · 400K</strong><span>my top videos</span></p></div></div>
+  <div><b>02</b><h3>Motion transfer</h3><p>The viral videos you’ve seen: click a template, upload your reference images, done. Make it for your own use case.</p></div>
+  <div><b>03</b><h3>Ad Studio</h3><p>From scratch or from an inspiration ad. Pick a format, add your product and script, and get the same ad style.</p></div>
  </div>
- <p class="after">We’ll open each one live. <b>The recording will be shared.</b></p>
+ <p class="after"><b>Plus micro dramas:</b> long-form series made inside Claude, with the same characters in every episode.</p>
 </div>
 <div class="foot"><span class="mono num"><b>06</b> / 13</span><div class="bar"><i style="width:46.2%"></i></div><span class="mono sect">Workflows</span></div><div class="grain"></div></section>
 

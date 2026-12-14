@@ -819,3 +819,13 @@ section[data-at="1"] .q1,section[data-at="2"] .q2,section[data-at="3"] .q3,secti
 section[data-at="5"] .qd{opacity:1;transform:none;border-color:var(--pink);background-color:#1a1016;box-shadow:0 0 40px rgba(255,61,139,.18)}
 .run.c4{grid-template-columns:repeat(4,1fr)}
 .mods .cap2{font-family:'Anton',Impact,sans-serif;font-size:40px;text-transform:uppercase;line-height:1;margin:-6px 0 24px}
+.run.c3{grid-template-columns:repeat(3,1fr)}
+.s-wf3 .run div{min-height:470px;display:flex;flex-direction:column}
+.s-wf3 .run p{font-size:26px}
+.s-wf3 .run div.hot{border-color:var(--pink);box-shadow:0 0 60px rgba(255,61,139,.18)}
+.s-wf3 .run p.proof{margin-top:auto;padding-top:22px;border-top:1.5px solid var(--line);color:var(--text);font-size:24px;line-height:1.4}
+.s-wf3 .run p.proof strong{font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:40px;color:var(--pink)}
+.s-wf3 .run div.proof{margin-top:auto;padding:22px 0 0;border:none;border-top:1.5px solid var(--line);border-radius:0;background:none;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:16px;animation:none}
+.s-wf3 .run div.proof p{margin:0;display:flex;flex-direction:column}
+.s-wf3 .run div.proof strong{font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:44px;line-height:1;color:var(--pink)}
+.s-wf3 .run div.proof span{font-size:20px;color:var(--mute);margin-top:6px}
