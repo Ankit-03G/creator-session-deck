@@ -897,3 +897,4 @@ section.s-mcp[data-at="1"] .bn .now{opacity:1;transform:none;border-color:var(--
 .on .sbs .pane{animation:rise .5s ease both}.on .sbs .pane.hf{animation-delay:.15s}
 .s-credits .fine{bottom:0}
 .sbs .shot{height:290px}.sbs ul{margin-top:16px;gap:8px}.s-credits .fine{bottom:-10px}
+.s-start2 .contact{position:absolute;left:0;top:540px;display:flex;align-items:center;gap:36px;font-size:32px}.s-start2 .contact .mono{font-size:18px;color:var(--pink)}.s-start2 .contact a{color:var(--text);text-decoration:none;font-weight:700}.s-start2 .ticks{display:none}
