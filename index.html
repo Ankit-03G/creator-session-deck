@@ -801,6 +801,37 @@ a.url:hover{color:var(--pink)}
 .on .s-start2 .why div,.s-start2.on .why div{animation:rise .5s ease both}
 .s-start2 .link{top:330px;font-size:28px}
 .s-start2 .url{top:400px;left:0;right:auto;font-size:84px}
+/* ===== about me ===== */
+.s-me .av{position:absolute;left:0;top:0;width:420px;height:420px;border-radius:32px;object-fit:cover;border:2px solid rgba(255,61,139,.5);box-shadow:0 40px 80px rgba(0,0,0,.55)}
+.s-me .who{position:absolute;left:468px;top:0;width:560px}
+.s-me .who h3{font-size:44px;line-height:1.1}
+.s-me .who .mono{display:block;font-size:20px;color:var(--pink);margin-top:12px}
+.s-me .who .q{font-size:32px;line-height:1.35;color:#e6e6ec;margin-top:30px}
+.facts2{display:flex;flex-direction:column;gap:16px;margin-top:34px}
+.facts2 div{background:var(--panel);border:1.5px solid var(--line);border-radius:20px;padding:20px 26px}
+.facts2 b{display:block;font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:44px;line-height:1;color:var(--pink)}
+.facts2 span{display:block;font-size:22px;line-height:1.35;color:var(--mute);margin-top:8px}
+.facts2 i{font-style:italic;color:var(--text)}
+.tiles3{position:absolute;right:0;top:0;width:650px;height:620px}
+.tiles3 .vc{position:absolute}
+.tiles3 .t1{left:0;top:0;width:650px;height:366px}
+.tiles3 .t2{left:0;top:386px;width:315px;height:177px}
+.tiles3 .t3{left:335px;top:386px;width:315px;height:177px}
+.tiles3 .cap{position:absolute;left:0;top:585px;font-size:18px;color:var(--mute)}
+.on .s-me .av,.s-me.on .av{animation:pop .7s cubic-bezier(.2,1.4,.4,1) both}
+.s-me.on .vc{animation:rise .6s ease .2s both}
+/* ===== four things ===== */
+.four{position:absolute;inset:0 0 40px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.qd{background:var(--panel);border:2px solid var(--line);border-radius:28px;padding:38px 32px;display:flex;flex-direction:column;opacity:.1;transform:translateY(24px);transition:opacity .45s ease,transform .45s ease,border-color .45s ease,box-shadow .45s ease,background-color .45s ease}
+.qd b{font-family:'Anton',Impact,sans-serif;font-weight:400;font-size:96px;line-height:1;color:var(--pink)}
+.qd .mono{font-size:18px;color:var(--pink);margin-top:20px}
+.qd h3{font-size:40px;line-height:1.12;margin-top:14px}
+.qd p{font-size:26px;line-height:1.4;color:var(--mute);margin-top:20px}
+section[data-at="2"] .q1,section[data-at="3"] .q1,section[data-at="3"] .q2,section[data-at="4"] .q1,section[data-at="4"] .q2,section[data-at="4"] .q3{opacity:.45;transform:none}
+section[data-at="1"] .q1,section[data-at="2"] .q2,section[data-at="3"] .q3,section[data-at="4"] .q4{opacity:1;transform:scale(1.04);border-color:var(--pink);background-color:#1a1016;box-shadow:0 0 70px rgba(255,61,139,.35);z-index:2}
+section[data-at="5"] .qd{opacity:1;transform:none;border-color:var(--pink);background-color:#1a1016;box-shadow:0 0 40px rgba(255,61,139,.18)}
+.run.c4{grid-template-columns:repeat(4,1fr)}
+.mods .cap2{font-family:'Anton',Impact,sans-serif;font-size:40px;text-transform:uppercase;line-height:1;margin:-6px 0 24px}
 
 #lb{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px}
 #lb.on{display:flex}#lb video{max-width:92vw;max-height:86vh;border-radius:12px;background:#000}
@@ -819,9 +850,32 @@ a.url:hover{color:var(--pink)}
 </div>
 <span class="host">Hosted with <b>Poulami</b> · presented by <b>Ankit, OpenDirector</b></span>
 <span class="ftag mono">Still from <b>The Rain Confession</b> · made on OpenDirector</span>
-<div class="foot"><span class="mono num"><b>01</b> / 11</span><div class="bar"><i style="width:9.1%"></i></div><span class="mono sect">Intro</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>01</b> / 13</span><div class="bar"><i style="width:7.7%"></i></div><span class="mono sect">Intro</span></div><div class="grain"></div></section>
 
-<section data-i="1" class="s-about2"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
+<section data-i="1" class="s-me"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
+<div class="glow" style="left:-100px;top:350px;width:800px;height:600px;background:rgba(255,61,139,.14)"></div>
+<div class="hd"><div><span class="kick">About me</span><h2>Hi, I’m <em>Ankit.</em></h2></div></div>
+<div class="body">
+ <img class="av" src="assets/ankit-avatar.jpg" alt="Ankit Kumar Gupta speaking at a workshop">
+ <div class="who">
+  <h3>Ankit Kumar Gupta</h3>
+  <span class="mono">AI Video Automation @ OpenDirector</span>
+  <p class="q">“I make AI videos, just like you. I love AI videos.”</p>
+  <div class="facts2">
+   <div><b>IIT Bombay</b><span>Led the AI filmmaking workshop, 6 Dec 2026</span></div>
+   <div><b>5 hours</b><span>hands-on: every attendee made a 60-second film, <i>The Rain Confession</i></span></div>
+  </div>
+ </div>
+ <div class="tiles3">
+  <div class="vc t1"><video data-src="assets/film/rain_confession_en.mp4" poster="assets/film/rc_4.jpg" muted loop playsinline preload="none"></video><span class="tag"><b>The Rain Confession</b></span><span class="snd">▶ Sound</span></div>
+  <div class="vc t2"><video data-src="assets/ads/BlaBliBlu.mp4" poster="assets/ads/BlaBliBlu.jpg" muted loop playsinline preload="none"></video></div>
+  <div class="vc t3"><video data-src="assets/ads/Desert_Beauty_Eyewa.mp4" poster="assets/ads/Desert_Beauty_Eyewa.jpg" muted loop playsinline preload="none"></video></div>
+  <span class="mono cap">Made on OpenDirector</span>
+ </div>
+</div>
+<div class="foot"><span class="mono num"><b>02</b> / 13</span><div class="bar"><i style="width:15.4%"></i></div><span class="mono sect">About</span></div><div class="grain"></div></section>
+
+<section data-i="2" class="s-about2"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
 <div class="hd"><div><span class="kick">Who we are</span><h2>Built by engineers. <em>Trusted by brands.</em></h2></div></div>
 <div class="body">
  <div class="team">
@@ -851,98 +905,51 @@ a.url:hover{color:var(--pink)}
   <div class="lc"><img class="ic" src="assets/logos/crafto.png" alt="Crafto"><span>Crafto</span></div>
  </div>
 </div>
-<div class="foot"><span class="mono num"><b>02</b> / 11</span><div class="bar"><i style="width:18.2%"></i></div><span class="mono sect">Who we are</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>03</b> / 13</span><div class="bar"><i style="width:23.1%"></i></div><span class="mono sect">Brands</span></div><div class="grain"></div></section>
 
-<section data-i="2" class="s-models2"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
+<section data-i="3" class="s-four"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
+<div class="glow" style="left:500px;top:420px;width:1000px;height:500px;background:rgba(255,61,139,.12)"></div>
+<div class="hd"><div><span class="kick">Four things to know</span><h2>What is <em>OpenDirector?</em></h2></div></div>
+<div class="body" data-step="5">
+ <div class="four">
+  <div class="qd q1" data-step="1"><b>01</b><span class="mono">For everyone</span><h3>Every top model in one place</h3><p>Video, image and audio. Every top model, ElevenLabs built in.</p></div>
+  <div class="qd q2" data-step="2"><b>02</b><span class="mono">Inbuilt workflows</span><h3>Workflows, not just a prompt box</h3><p>Micro drama series, motion transfer and Ad Studio templates, ready to use.</p></div>
+  <div class="qd q3" data-step="3"><b>03</b><span class="mono">Claude &amp; ChatGPT</span><h3>Make videos by chatting</h3><p>Paste one code to connect. Then plan, generate and edit in Claude or ChatGPT.</p></div>
+  <div class="qd q4" data-step="4"><b>04</b><span class="mono">Costing</span><h3>Better and cheaper than Higgsfield</h3><p>Seedance 2.5 costs 9–52% less, depending on the Higgsfield plan. Credits never expire. 1 credit = $1.</p></div>
+ </div>
+</div>
+<div class="foot"><span class="mono num"><b>04</b> / 13</span><div class="bar"><i style="width:30.8%"></i></div><span class="mono sect">What is OpenDirector</span></div><div class="grain"></div></section>
+
+<section data-i="4" class="s-models2"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
 <div class="glow" style="left:1200px;top:300px;width:700px;height:600px;background:rgba(155,123,242,.14)"></div>
-<div class="hd"><div><span class="kick">One account</span><h2>Every top model. <em>One place.</em></h2></div></div>
+<div class="hd"><div><span class="kick">01 · For everyone</span><h2>Every top model. <em>One place.</em></h2></div></div>
 <div class="body">
  <div class="mods">
-  <div><span class="mono">Video</span><div class="chips"><span>Seedance 2.5</span><span>Seedance 2.5 Flash</span><span>Seedance 2.0</span><span class="new">MAGI-2</span><span>Veo 3.1</span><span>Kling 3.0</span><span>Gemini Omni Flash</span><span>Grok Imagine 1.5</span><span>Wan 3.0</span><span>HappyHorse 1.1</span></div></div>
-  <div><span class="mono">Image</span><div class="chips"><span>Nano Banana 3</span><span>Nano Banana Pro</span><span>GPT Image 2.6</span><span>Seedream 5.0 Pro</span></div></div>
-  <div><span class="mono">Voice &amp; finishing</span><div class="chips"><span>ElevenLabs voices</span><span>Music</span><span>Sound effects</span><span>Lip sync</span><span>Upscale to 4K</span></div></div>
-  <p class="nb">If you’ve used Higgsfield, you already know the screens: pick a model, write the prompt, generate. <b>Every price is shown in dollars, next to the model.</b></p>
+  <div><span class="mono">Video</span><p class="cap2">Every top model</p><div class="chips"><span>Seedance 2.5</span><span>Seedance 2.0</span><span class="new">MAGI-2</span><span>MiniMax</span><span>Wan 3.0</span><span>Kling 3.0</span><span>Veo 3.1</span><span>Gemini Omni Flash</span><span>Grok Imagine 1.5</span><span>HappyHorse 1.1</span></div></div>
+  <div><span class="mono">Image</span><p class="cap2">Nano Banana 3, live now</p><div class="chips"><span class="new">Nano Banana 3</span><span>Nano Banana Pro</span><span>GPT Image 2.6</span><span>Seedream 5.0 Pro</span></div></div>
+  <div><span class="mono">Audio</span><p class="cap2">ElevenLabs, built in</p><div class="chips"><span>ElevenLabs voices</span><span>Music</span><span>Sound effects</span><span>Lip sync</span></div></div>
+  <p class="nb">Just like any other platform: <b>come in, use your credits, and generate directly.</b> No need to go to ElevenLabs separately.</p>
  </div>
 </div>
-<div class="foot"><span class="mono num"><b>03</b> / 11</span><div class="bar"><i style="width:27.3%"></i></div><span class="mono sect">Every model</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>05</b> / 13</span><div class="bar"><i style="width:38.5%"></i></div><span class="mono sect">For everyone</span></div><div class="grain"></div></section>
 
-<section data-i="3" class="s-cost"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
-<div class="glow" style="left:-150px;top:180px;width:900px;height:500px;background:rgba(255,61,139,.16)"></div>
-<div class="hd"><div><span class="kick">What it costs · Seedance 2.5</span><h2>Less than every <em>Higgsfield plan.</em></h2></div></div>
-<div class="body">
- <div class="ct c5">
-  <div class="r th"><span>One 10 s clip</span><span>OpenDirector</span><span><img class="hflogo" src="assets/logos/higgsfield.png" alt="">Basic · 7.5¢</span><span><img class="hflogo" src="assets/logos/higgsfield.png" alt="">Plus · 4.9¢</span><span><img class="hflogo" src="assets/logos/higgsfield.png" alt="">Ultra · 4.3¢</span></div>
-  <div class="r"><span>480p</span><b>$1.13</b><i>$2.25</i><i>$1.47</i><i>$1.29</i></div>
-  <div class="r"><span>720p</span><b>$2.54</b><i>$5.25</i><i>$3.43</i><i>$3.01</i></div>
-  <div class="r"><span>1080p</span><b>$6.26</b><i>$12.00</i><i>$7.84</i><i>$6.88</i></div>
-  <div class="r"><span>4K</span><b>$10.05</b><i>$21.00</i><i>$13.72</i><i>$12.04</i></div>
- </div>
- <div class="save"><span class="mono">You save</span><b>48–52%<small>vs Basic</small></b><b>20–27%<small>vs Plus</small></b><b>9–16%<small>vs Ultra</small></b></div>
- <p class="fine">Higgsfield credits per clip from its own quotes, priced at each monthly plan’s cost per credit. OpenDirector from its live rate card, 1 credit = $1. Both read 14 Dec 2026.</p>
-</div>
-<div class="foot"><span class="mono num"><b>04</b> / 11</span><div class="bar"><i style="width:36.4%"></i></div><span class="mono sect">What it costs</span></div><div class="grain"></div></section>
-
-<section data-i="4" class="s-expiry"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
-<div class="glow" style="left:1100px;top:400px;width:800px;height:500px;background:rgba(209,254,23,.08)"></div>
-<div class="hd"><div><span class="kick">The cost nobody shows</span><h2>Unused credits <em>cost you too.</em></h2></div></div>
-<div class="body">
- <p class="lead">Higgsfield Ultra is <b>$129 for 3,000 credits a month</b>, and what you don’t use is gone at month end. One Seedance 2.5 clip, 10 s at 1080p, takes 160 of them.</p>
- <div class="cards4">
-  <div><b>$6.88</b><span>per clip if you use every credit</span></div>
-  <div><b>$9.17</b><span>per clip if you use 75%</span></div>
-  <div><b>$13.76</b><span>per clip if you use half</span></div>
-  <div class="od"><b>$6.26</b><span>per clip on OpenDirector, every time</span></div>
- </div>
- <p class="keep">Higgsfield top-up credits expire after 90 days. <em>OpenDirector credits stay until you use them.</em></p>
-</div>
-<div class="foot"><span class="mono num"><b>05</b> / 11</span><div class="bar"><i style="width:45.5%"></i></div><span class="mono sect">What it costs</span></div><div class="grain"></div></section>
-
-<section data-i="5" class="s-cost"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
-<div class="hd"><div><span class="kick">What it costs · other models</span><h2>Cheaper on most models. <em>Not all.</em></h2></div></div>
-<div class="body">
- <div class="ct c5b">
-  <div class="r th"><span>Model</span><span>One clip</span><span>OpenDirector</span><span><img class="hflogo" src="assets/logos/higgsfield.png" alt="">Ultra · 4.3¢</span><span>You save</span></div>
-  <div class="r"><span>Seedance 2.5 Flash</span><span>10 s · 720p</span><b>$1.66</b><i>$2.15</i><em>23%</em></div>
-  <div class="r"><span>Seedance 2.0</span><span>10 s · 1080p</span><b>$4.11</b><i>$5.16</i><em>20%</em></div>
-  <div class="r"><span>MAGI-2</span><span>10 s · 1080p</span><b>$0.96</b><i>$1.08</i><em>11%</em></div>
-  <div class="r"><span>Veo 3.1 Fast</span><span>8 s · 720p · sound</span><b>$1.20</b><i>$1.38</i><em>13%</em></div>
-  <div class="r"><span>Veo 3.1 Lite</span><span>8 s · 720p</span><b>$0.32</b><i>$0.52</i><em>38%</em></div>
-  <div class="r"><span>Gemini Omni Flash 1.2</span><span>10 s · 720p</span><b>$0.70</b><i>$0.97</i><em>28%</em></div>
-  <div class="r"><span>Grok Imagine 1.5</span><span>10 s · 720p</span><b>$1.40</b><i>$1.94</i><em>28%</em></div>
- </div>
- <p class="fine">Higgsfield costs less on Kling 3.0, Wan 3.0 and Seedance 2.0 Mini. Compared with Ultra at 4.3¢ a credit; Plus and Basic cost more per credit, so the gap is wider there. Read 14 Dec 2026.</p>
-</div>
-<div class="foot"><span class="mono num"><b>06</b> / 11</span><div class="bar"><i style="width:54.5%"></i></div><span class="mono sect">What it costs</span></div><div class="grain"></div></section>
-
-<section data-i="6" class="s-magi"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
-<div class="glow" style="left:-100px;top:200px;width:1000px;height:700px;background:rgba(255,61,139,.18)"></div>
-<div class="hd"><div><span class="kick">New on OpenDirector · MAGI-2</span></div></div>
-<div class="big">$0.96</div>
-<div class="per">for 10 s of 1080p video with sound</div>
-<div class="txt">
- <p>A full minute costs <b>$5.76</b>. That makes bulk micro drama affordable: draft many takes, keep the best.</p>
- <p class="warn"><b>Know before you use it:</b> MAGI-2 ignores audio references, so a reference voice’s expression isn’t carried over.</p>
-</div>
-<div class="foot"><span class="mono num"><b>07</b> / 11</span><div class="bar"><i style="width:63.6%"></i></div><span class="mono sect">What it costs</span></div><div class="grain"></div></section>
-
-<section data-i="7" class="s-tonight"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
+<section data-i="5" class="s-tonight"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
 <div class="glow" style="left:600px;top:500px;width:900px;height:500px;background:rgba(155,123,242,.12)"></div>
-<div class="hd"><div><span class="kick">Tonight’s demo</span><h2>What we’ll <em>build tonight.</em></h2></div></div>
+<div class="hd"><div><span class="kick">02 · Inbuilt workflows</span><h2>Workflows, <em>built in.</em></h2></div></div>
 <div class="body">
- <div class="run">
-  <div><b>01</b><h3>The platform</h3><p>Video and image models, voices, and the full-size prompt box.</p></div>
-  <div><b>02</b><h3>Connect Claude</h3><p>Paste one code, and Claude runs OpenDirector for you.</p></div>
-  <div><b>03</b><h3>Motion transfer</h3><p>Our answer to Genjutsu: give any character the moves from a reference video.</p></div>
-  <div><b>04</b><h3>Micro drama</h3><p>Eight episodes from one script, with the same characters throughout.</p></div>
-  <div><b>05</b><h3>Ad Studio</h3><p>Ready-made ad formats: pick a template, add your product.</p></div>
+ <div class="run c4">
+  <div><b>01</b><h3>Micro drama series</h3><p>Eight episodes from one script, with the same characters throughout.</p></div>
+  <div><b>02</b><h3>Motion transfer</h3><p>Our answer to Genjutsu: give any character the moves from a reference video.</p></div>
+  <div><b>03</b><h3>Ad Studio</h3><p>Ready-made ad formats: pick a template, add your product.</p></div>
+  <div><b>04</b><h3>Full-size prompt box</h3><p>Long prompts open in a full popup, not a cramped field.</p></div>
  </div>
- <p class="after">Then Poulami takes over. <b>The recording will be shared</b>, and Wednesday’s assignment builds on tonight.</p>
+ <p class="after">We’ll open each one live. <b>The recording will be shared.</b></p>
 </div>
-<div class="foot"><span class="mono num"><b>08</b> / 11</span><div class="bar"><i style="width:72.7%"></i></div><span class="mono sect">Tonight</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>06</b> / 13</span><div class="bar"><i style="width:46.2%"></i></div><span class="mono sect">Workflows</span></div><div class="grain"></div></section>
 
-<section data-i="8" class="s-series"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
+<section data-i="6" class="s-series"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
 <div class="glow" style="left:-100px;top:300px;width:800px;height:600px;background:rgba(255,61,139,.12)"></div>
-<div class="hd"><div><span class="kick">Series &amp; micro dramas</span><h2>Same faces. Same voices. <em>Every episode.</em></h2></div></div>
+<div class="hd"><div><span class="kick">02 · Inbuilt workflows · Series</span><h2>Same faces. Same voices. <em>Every episode.</em></h2></div></div>
 <div class="body">
  <div class="shot"><img src="assets/film/series_cast.jpg" alt="OpenDirector series: cast, voices and sets"><span class="mono">OpenDirector · Series · Cast, sets &amp; props</span></div>
  <div class="right">
@@ -952,10 +959,10 @@ a.url:hover{color:var(--pink)}
   <div class="cl"><span class="mono">Micro dramas for</span><img src="assets/logos/kukufm.png" alt="Kuku"><b>Kuku TV</b><img src="assets/logos/verticaltv.png" alt="VerticalTV"><b>VerticalTV</b></div>
  </div>
 </div>
-<div class="foot"><span class="mono num"><b>09</b> / 11</span><div class="bar"><i style="width:81.8%"></i></div><span class="mono sect">Tonight</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>07</b> / 13</span><div class="bar"><i style="width:53.8%"></i></div><span class="mono sect">Workflows</span></div><div class="grain"></div></section>
 
-<section data-i="9" class="s-claude"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
-<div class="hd"><div><span class="kick">Inside Claude &amp; ChatGPT</span><h2>Direct and edit <em>by chatting.</em></h2></div></div>
+<section data-i="7" class="s-claude"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
+<div class="hd"><div><span class="kick">03 · Claude &amp; ChatGPT</span><h2>Direct and edit <em>by chatting.</em></h2></div></div>
 <div class="body">
  <div class="steps">
   <div><b>01</b><h3>Plan</h3><p>Script, screenplay and shots, in chat.</p></div>
@@ -983,9 +990,68 @@ a.url:hover{color:var(--pink)}
   </div>
  </div>
 </div>
-<div class="foot"><span class="mono num"><b>10</b> / 11</span><div class="bar"><i style="width:90.9%"></i></div><span class="mono sect">Tonight</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>08</b> / 13</span><div class="bar"><i style="width:61.5%"></i></div><span class="mono sect">Claude & ChatGPT</span></div><div class="grain"></div></section>
 
-<section data-i="10" class="s-start s-start2"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
+<section data-i="8" class="s-cost"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
+<div class="glow" style="left:-150px;top:180px;width:900px;height:500px;background:rgba(255,61,139,.16)"></div>
+<div class="hd"><div><span class="kick">04 · Costing · Seedance 2.5</span><h2>Less than every <em>Higgsfield plan.</em></h2></div></div>
+<div class="body">
+ <div class="ct c5">
+  <div class="r th"><span>One 10 s clip</span><span>OpenDirector</span><span><img class="hflogo" src="assets/logos/higgsfield.png" alt="">Basic · 7.5¢</span><span><img class="hflogo" src="assets/logos/higgsfield.png" alt="">Plus · 4.9¢</span><span><img class="hflogo" src="assets/logos/higgsfield.png" alt="">Ultra · 4.3¢</span></div>
+  <div class="r"><span>480p</span><b>$1.13</b><i>$2.25</i><i>$1.47</i><i>$1.29</i></div>
+  <div class="r"><span>720p</span><b>$2.54</b><i>$5.25</i><i>$3.43</i><i>$3.01</i></div>
+  <div class="r"><span>1080p</span><b>$6.26</b><i>$12.00</i><i>$7.84</i><i>$6.88</i></div>
+  <div class="r"><span>4K</span><b>$10.05</b><i>$21.00</i><i>$13.72</i><i>$12.04</i></div>
+ </div>
+ <div class="save"><span class="mono">You save</span><b>48–52%<small>vs Basic</small></b><b>20–27%<small>vs Plus</small></b><b>9–16%<small>vs Ultra</small></b></div>
+ <p class="fine">Higgsfield credits per clip from its own quotes, priced at each monthly plan’s cost per credit. OpenDirector from its live rate card, 1 credit = $1. Both read 14 Dec 2026.</p>
+</div>
+<div class="foot"><span class="mono num"><b>09</b> / 13</span><div class="bar"><i style="width:69.2%"></i></div><span class="mono sect">Costing</span></div><div class="grain"></div></section>
+
+<section data-i="9" class="s-expiry"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
+<div class="glow" style="left:1100px;top:400px;width:800px;height:500px;background:rgba(209,254,23,.08)"></div>
+<div class="hd"><div><span class="kick">04 · Costing · Expiring credits</span><h2>Unused credits <em>cost you too.</em></h2></div></div>
+<div class="body">
+ <p class="lead">Higgsfield Ultra is <b>$129 for 3,000 credits a month</b>, and what you don’t use is gone at month end. One Seedance 2.5 clip, 10 s at 1080p, takes 160 of them.</p>
+ <div class="cards4">
+  <div><b>$6.88</b><span>per clip if you use every credit</span></div>
+  <div><b>$9.17</b><span>per clip if you use 75%</span></div>
+  <div><b>$13.76</b><span>per clip if you use half</span></div>
+  <div class="od"><b>$6.26</b><span>per clip on OpenDirector, every time</span></div>
+ </div>
+ <p class="keep">Higgsfield top-up credits expire after 90 days. <em>OpenDirector credits stay until you use them.</em></p>
+</div>
+<div class="foot"><span class="mono num"><b>10</b> / 13</span><div class="bar"><i style="width:76.9%"></i></div><span class="mono sect">Costing</span></div><div class="grain"></div></section>
+
+<section data-i="10" class="s-cost"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
+<div class="hd"><div><span class="kick">04 · Costing · Other models</span><h2>Cheaper on most models. <em>Not all.</em></h2></div></div>
+<div class="body">
+ <div class="ct c5b">
+  <div class="r th"><span>Model</span><span>One clip</span><span>OpenDirector</span><span><img class="hflogo" src="assets/logos/higgsfield.png" alt="">Ultra · 4.3¢</span><span>You save</span></div>
+  <div class="r"><span>Seedance 2.5 Flash</span><span>10 s · 720p</span><b>$1.66</b><i>$2.15</i><em>23%</em></div>
+  <div class="r"><span>Seedance 2.0</span><span>10 s · 1080p</span><b>$4.11</b><i>$5.16</i><em>20%</em></div>
+  <div class="r"><span>MAGI-2</span><span>10 s · 1080p</span><b>$0.96</b><i>$1.08</i><em>11%</em></div>
+  <div class="r"><span>Veo 3.1 Fast</span><span>8 s · 720p · sound</span><b>$1.20</b><i>$1.38</i><em>13%</em></div>
+  <div class="r"><span>Veo 3.1 Lite</span><span>8 s · 720p</span><b>$0.32</b><i>$0.52</i><em>38%</em></div>
+  <div class="r"><span>Gemini Omni Flash 1.2</span><span>10 s · 720p</span><b>$0.70</b><i>$0.97</i><em>28%</em></div>
+  <div class="r"><span>Grok Imagine 1.5</span><span>10 s · 720p</span><b>$1.40</b><i>$1.94</i><em>28%</em></div>
+ </div>
+ <p class="fine">Higgsfield costs less on Kling 3.0, Wan 3.0 and Seedance 2.0 Mini. Compared with Ultra at 4.3¢ a credit; Plus and Basic cost more per credit, so the gap is wider there. Read 14 Dec 2026.</p>
+</div>
+<div class="foot"><span class="mono num"><b>11</b> / 13</span><div class="bar"><i style="width:84.6%"></i></div><span class="mono sect">Costing</span></div><div class="grain"></div></section>
+
+<section data-i="11" class="s-magi"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
+<div class="glow" style="left:-100px;top:200px;width:1000px;height:700px;background:rgba(255,61,139,.18)"></div>
+<div class="hd"><div><span class="kick">04 · Costing · New: MAGI-2</span></div></div>
+<div class="big">$0.96</div>
+<div class="per">for 10 s of 1080p video with sound</div>
+<div class="txt">
+ <p>A full minute costs <b>$5.76</b>. That makes bulk micro drama affordable: draft many takes, keep the best.</p>
+ <p class="warn"><b>Know before you use it:</b> MAGI-2 ignores audio references, so a reference voice’s expression isn’t carried over.</p>
+</div>
+<div class="foot"><span class="mono num"><b>12</b> / 13</span><div class="bar"><i style="width:92.3%"></i></div><span class="mono sect">Costing</span></div><div class="grain"></div></section>
+
+<section data-i="12" class="s-start s-start2"><div class="gridov"></div><div class="top"><div class="lock"><img src="assets/logos/od-white.png" alt="OpenDirector"></div><span class="mono meta">OpenDirector · Live session · 14 Dec 2026</span></div>
 <div class="glow" style="left:1250px;top:200px;width:700px;height:700px;background:rgba(255,61,139,.16)"></div>
 <div class="hd"><div><span class="kick">Get started</span><h2>Start making <em>tonight.</em></h2></div></div>
 <div class="body">
@@ -1002,7 +1068,7 @@ a.url:hover{color:var(--pink)}
   <ol><li>Sign up with the link.</li><li>Connect Claude with the code we showed.</li><li>Make a first clip: MAGI-2, or Seedance 2.5 at 480p.</li><li>Do Wednesday’s assignment on OpenDirector.</li></ol>
  </div>
 </div>
-<div class="foot"><span class="mono num"><b>11</b> / 11</span><div class="bar"><i style="width:100.0%"></i></div><span class="mono sect">Get started</span></div><div class="grain"></div></section>
+<div class="foot"><span class="mono num"><b>13</b> / 13</span><div class="bar"><i style="width:100.0%"></i></div><span class="mono sect">Get started</span></div><div class="grain"></div></section>
 
 </div>
 <div id="lb"><video controls playsinline></video><span class="x">Esc / click outside to close</span></div>
@@ -1012,16 +1078,20 @@ a.url:hover{color:var(--pink)}
   const st=document.getElementById('stage'), ss=[...st.children];
   const fit=()=>{const k=Math.min(innerWidth/1920,innerHeight/1080); st.style.transform=`translate(-50%,-50%) scale(${k})`;};
   addEventListener('resize',fit); fit();
-  let cur=-1;
-  const go=n=>{n=Math.max(0,Math.min(ss.length-1,n)); if(n===cur) return; if(cur>=0) ss[cur].classList.remove('on'); cur=n; ss[n].classList.add('on');
+  const steps=ss.map(s=>{let m=0; s.querySelectorAll('[data-step]').forEach(e=>{m=Math.max(m,+e.dataset.step||0);}); return m;});
+  let cur=-1, at=0;
+  const setAt=a=>{at=a; ss[cur].dataset.at=a;};
+  const go=(n,back)=>{n=Math.max(0,Math.min(ss.length-1,n)); if(n===cur) return; if(cur>=0) ss[cur].classList.remove('on'); cur=n; ss[n].classList.add('on'); setAt(back?steps[n]:0);
     history.replaceState(null,'','#'+(n+1));
     document.querySelectorAll('#stage video').forEach(v=>{ if(!ss[n].contains(v)) v.pause(); });
     ss[n].querySelectorAll('video[data-src]').forEach(v=>{ if(!v.src) v.src=v.dataset.src; v.muted=true; v.play().catch(()=>{}); });};
+  const next=()=>{ if(at<steps[cur]) setAt(at+1); else go(cur+1); };
+  const prev=()=>{ if(at>0) setAt(at-1); else go(cur-1,true); };
   go((parseInt(location.hash.slice(1))||1)-1);
   addEventListener('keydown',e=>{const k=e.key;
     if(lb.classList.contains('on')){ if(k==='Escape') closeLB(); return; }
-    if(['ArrowRight','PageDown','Enter',' '].includes(k)){e.preventDefault();go(cur+1);}
-    else if(['ArrowLeft','PageUp','Backspace'].includes(k)){e.preventDefault();go(cur-1);}
+    if(['ArrowRight','PageDown','Enter',' '].includes(k)){e.preventDefault();next();}
+    else if(['ArrowLeft','PageUp','Backspace'].includes(k)){e.preventDefault();prev();}
     else if(k==='Home')go(0); else if(k==='End')go(ss.length-1);
     else if(k==='f'||k==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{});}
   });
@@ -1029,9 +1099,9 @@ a.url:hover{color:var(--pink)}
   const closeLB=()=>{ lbv.pause(); lbv.removeAttribute('src'); lbv.load(); lb.classList.remove('on'); };
   addEventListener('click',e=>{ if(e.target.closest('a')) return;
     if(lb.classList.contains('on')){ if(!e.target.closest('#lb video')) closeLB(); return; }
-    const vc=e.target.closest('.vc'); if(vc){ const v=vc.querySelector('video'); v.pause(); lbv.src=v.dataset.src; lbv.muted=false; lb.classList.add('on'); lbv.play().catch(()=>{}); return; } go(e.clientX>innerWidth*0.3?cur+1:cur-1); });
+    const vc=e.target.closest('.vc'); if(vc){ const v=vc.querySelector('video'); v.pause(); lbv.src=v.dataset.src; lbv.muted=false; lb.classList.add('on'); lbv.play().catch(()=>{}); return; } if(e.clientX>innerWidth*0.3) next(); else prev(); });
   let tx=null; addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
-  addEventListener('touchend',e=>{ if(tx===null) return; const dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>40) go(cur+(dx<0?1:-1)); tx=null; });
+  addEventListener('touchend',e=>{ if(tx===null) return; const dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>40) (dx<0?next:prev)(); tx=null; });
 })();
 </script>
 </body></html>

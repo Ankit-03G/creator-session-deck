@@ -44,16 +44,20 @@ html,body{{height:100%;background:#000;overflow:hidden}}
   const st=document.getElementById('stage'), ss=[...st.children];
   const fit=()=>{{const k=Math.min(innerWidth/1920,innerHeight/1080); st.style.transform=`translate(-50%,-50%) scale(${{k}})`;}};
   addEventListener('resize',fit); fit();
-  let cur=-1;
-  const go=n=>{{n=Math.max(0,Math.min(ss.length-1,n)); if(n===cur) return; if(cur>=0) ss[cur].classList.remove('on'); cur=n; ss[n].classList.add('on');
+  const steps=ss.map(s=>{{let m=0; s.querySelectorAll('[data-step]').forEach(e=>{{m=Math.max(m,+e.dataset.step||0);}}); return m;}});
+  let cur=-1, at=0;
+  const setAt=a=>{{at=a; ss[cur].dataset.at=a;}};
+  const go=(n,back)=>{{n=Math.max(0,Math.min(ss.length-1,n)); if(n===cur) return; if(cur>=0) ss[cur].classList.remove('on'); cur=n; ss[n].classList.add('on'); setAt(back?steps[n]:0);
     history.replaceState(null,'','#'+(n+1));
     document.querySelectorAll('#stage video').forEach(v=>{{ if(!ss[n].contains(v)) v.pause(); }});
     ss[n].querySelectorAll('video[data-src]').forEach(v=>{{ if(!v.src) v.src=v.dataset.src; v.muted=true; v.play().catch(()=>{{}}); }});}};
+  const next=()=>{{ if(at<steps[cur]) setAt(at+1); else go(cur+1); }};
+  const prev=()=>{{ if(at>0) setAt(at-1); else go(cur-1,true); }};
   go((parseInt(location.hash.slice(1))||1)-1);
   addEventListener('keydown',e=>{{const k=e.key;
     if(lb.classList.contains('on')){{ if(k==='Escape') closeLB(); return; }}
-    if(['ArrowRight','PageDown','Enter',' '].includes(k)){{e.preventDefault();go(cur+1);}}
-    else if(['ArrowLeft','PageUp','Backspace'].includes(k)){{e.preventDefault();go(cur-1);}}
+    if(['ArrowRight','PageDown','Enter',' '].includes(k)){{e.preventDefault();next();}}
+    else if(['ArrowLeft','PageUp','Backspace'].includes(k)){{e.preventDefault();prev();}}
     else if(k==='Home')go(0); else if(k==='End')go(ss.length-1);
     else if(k==='f'||k==='F'){{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{{}});}}
   }});
@@ -61,9 +65,9 @@ html,body{{height:100%;background:#000;overflow:hidden}}
   const closeLB=()=>{{ lbv.pause(); lbv.removeAttribute('src'); lbv.load(); lb.classList.remove('on'); }};
   addEventListener('click',e=>{{ if(e.target.closest('a')) return;
     if(lb.classList.contains('on')){{ if(!e.target.closest('#lb video')) closeLB(); return; }}
-    const vc=e.target.closest('.vc'); if(vc){{ const v=vc.querySelector('video'); v.pause(); lbv.src=v.dataset.src; lbv.muted=false; lb.classList.add('on'); lbv.play().catch(()=>{{}}); return; }} go(e.clientX>innerWidth*0.3?cur+1:cur-1); }});
+    const vc=e.target.closest('.vc'); if(vc){{ const v=vc.querySelector('video'); v.pause(); lbv.src=v.dataset.src; lbv.muted=false; lb.classList.add('on'); lbv.play().catch(()=>{{}}); return; }} if(e.clientX>innerWidth*0.3) next(); else prev(); }});
   let tx=null; addEventListener('touchstart',e=>tx=e.touches[0].clientX,{{passive:true}});
-  addEventListener('touchend',e=>{{ if(tx===null) return; const dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>40) go(cur+(dx<0?1:-1)); tx=null; }});
+  addEventListener('touchend',e=>{{ if(tx===null) return; const dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>40) (dx<0?next:prev)(); tx=null; }});
 }})();
 </script>
 </body></html>
